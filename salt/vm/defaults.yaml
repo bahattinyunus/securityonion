@@ -1,5 +1,0 @@
-vm:
-  user:
-    soqemussh:
-      enabled: False
-      passwordHash:

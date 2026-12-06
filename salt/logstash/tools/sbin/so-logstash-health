@@ -1,3 +1,0 @@
-#!/bin/bash
-
-curl -s -L http://localhost:9600/_health_report | jq

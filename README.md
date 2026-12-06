@@ -48,3 +48,7 @@ https://docs.securityonion.net/en/2.4/faq.html
 ### Feedback
 
 https://docs.securityonion.net/en/2.4/community-support.html
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>

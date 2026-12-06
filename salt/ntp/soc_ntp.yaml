@@ -1,6 +1,0 @@
-ntp:
-  config:
-    servers:
-      description: NTP Server List
-      title: NTP Servers
-      helpLink: ntp.html
